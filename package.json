@@ -1,0 +1,70 @@
+{
+  "name": "health.epink.app",
+  "displayName": "Epink",
+  "version": "1.0.0",
+  "description": "A sample Apache Cordova application that responds to the deviceready event.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecosystem:cordova"
+  ],
+  "author": "Apache Cordova Team",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "cordova-android": "^13.0.0",
+    "cordova-browser": "^7.0.0",
+    "cordova-custom-config": "^5.1.1",
+    "cordova-ios": "^7.1.1",
+    "cordova-plugin-android-permissions": "^1.1.5",
+    "cordova-plugin-androidx-adapter": "^1.1.3",
+    "cordova-plugin-camera": "^8.0.0",
+    "cordova-plugin-device": "^3.0.0",
+    "cordova-plugin-dialogs": "^2.0.2",
+    "cordova-plugin-file": "^8.1.3",
+    "cordova-plugin-geolocation": "^5.0.0",
+    "cordova-plugin-health": "^3.2.4",
+    "cordova-plugin-inappbrowser": "^6.0.0",
+    "cordova-plugin-media-capture": "^6.0.0",
+    "cordova-plugin-statusbar": "^4.0.0",
+    "cordova.plugins.diagnostic": "^7.2.3"
+  },
+  "cordova": {
+    "plugins": {
+      "cordova-plugin-androidx-adapter": {},
+      "cordova-plugin-health": {
+        "FIT_API_VERSION": "20.0.0",
+        "PLAY_AUTH_VERSION": "19.0.0"
+      },
+      "cordova-plugin-inappbrowser": {},
+      "cordova-plugin-geolocation": {
+        "GPS_REQUIRED": "true"
+      },
+      "cordova-plugin-android-permissions": {},
+      "cordova-plugin-device": {},
+      "cordova.plugins.diagnostic": {
+        "ANDROIDX_VERSION": "1.0.0",
+        "ANDROIDX_APPCOMPAT_VERSION": "1.3.1"
+      },
+      "cordova-custom-config": {},
+      "cordova-plugin-dialogs": {},
+      "cordova-plugin-statusbar": {},
+      "cordova-plugin-camera": {
+        "ANDROIDX_CORE_VERSION": "1.6.+"
+      },
+      "cordova-plugin-file": {
+        "ANDROIDX_WEBKIT_VERSION": "1.4.0"
+      },
+      "cordova-plugin-media-capture": {}
+    },
+    "platforms": [
+      "browser",
+      "android"
+    ]
+  },
+  "dependencies": {
+    "connectycube": "^3.16.0",
+    "cordova": "^11.0.0"
+  }
+}
